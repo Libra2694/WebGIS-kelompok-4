@@ -14,7 +14,7 @@
     </div>
     <div class="card-body">
         <p class="text-muted small mb-2">
-            Pilih tema peta melalui tombol di atas atau ikon layer di pojok kanan atas peta. Tema <strong>Satelit</strong> sangat direkomendasikan untuk mengamati tutupan lahan perkebunan kelapa sawit di Provinsi Jambi.
+            Pilih tema peta melalui tombol di atas atau ikon layer di pojok kanan atas peta. Tema <strong>Satelit</strong> sangat direkomendasikan untuk mengamati tutupan lahan perkebunan kelapa di Provinsi Jambi.
         </p>
         <div id="map" style="width: 100%; height: 550px; border-radius: 6px;"></div>
     </div>

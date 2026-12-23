@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Zona Kelapa Tanjung Jabung Timur",
+        "kabupaten": "Tanjung Jabung Timur",
+        "luas_ha": 24000,
+        "produksi_ton": 46160,
+        "klasifikasi": "Tinggi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[103.55, -0.95], [104.25, -0.95], [104.25, -1.20], [103.55, -1.20], [103.55, -0.95]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Zona Kelapa Tanjung Jabung Barat",
+        "kabupaten": "Tanjung Jabung Barat",
+        "luas_ha": 20100,
+        "produksi_ton": 38180,
+        "klasifikasi": "Tinggi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[103.25, -0.75], [103.54, -0.75], [103.54, -1.05], [103.25, -1.05], [103.25, -0.75]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Zona Kelapa Muaro Jambi",
+        "kabupaten": "Muaro Jambi",
+        "luas_ha": 3400,
+        "produksi_ton": 5100,
+        "klasifikasi": "Sedang"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[103.65, -1.52], [103.85, -1.52], [103.85, -1.72], [103.65, -1.72], [103.65, -1.52]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Zona Kelapa Batanghari",
+        "kabupaten": "Batanghari",
+        "luas_ha": 1850,
+        "produksi_ton": 2035,
+        "klasifikasi": "Rendah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[103.16, -1.64], [103.36, -1.64], [103.36, -1.82], [103.16, -1.82], [103.16, -1.64]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Zona Kelapa Tebo",
+        "kabupaten": "Tebo",
+        "luas_ha": 1200,
+        "produksi_ton": 1440,
+        "klasifikasi": "Sedang"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[102.02, -1.25], [102.22, -1.25], [102.22, -1.45], [102.02, -1.45], [102.02, -1.25]]]
+      }
+    }
+  ]
+}

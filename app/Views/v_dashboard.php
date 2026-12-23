@@ -1,13 +1,10 @@
-<div class="row mb-4">
-    
-
 <div class="card mb-4">
     <div class="card-header">
         <i class="fas fa-info-circle me-1"></i>
         Informasi Proyek — Kelompok 4
     </div>
     <div class="card-body">
-        <h5 class="card-title">WebGIS Pemetaan Sebaran & Produktivitas Perkebunan Kelapa Sawit Jambi</h5>
+        <h5 class="card-title">WebGIS Pemetaan Sebaran &amp; Produktivitas Perkebunan Kelapa Provinsi Jambi</h5>
         <p class="card-text text-muted mb-3">
             Aplikasi ini dibangun menggunakan <strong>CodeIgniter 4</strong>, template <strong>SB Admin</strong>, dan <strong>Leaflet.js</strong>
         </p>

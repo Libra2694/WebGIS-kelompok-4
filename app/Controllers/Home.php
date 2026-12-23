@@ -33,7 +33,7 @@ class Home extends BaseController
     public function Marker()
     {
         $data = [
-            'judul' => 'Marker Sebaran Kebun Sawit',
+            'judul' => 'Marker Sebaran Kebun Kelapa',
             'page' => 'v_marker'
         ];
         return view('v-template', $data);
@@ -42,7 +42,7 @@ class Home extends BaseController
     public function Polygon()
     {
         $data = [
-            'judul' => 'Polygon & Produktivitas Sawit',
+            'judul' => 'Polygon & Produktivitas Kelapa',
             'page' => 'v_polygon'
         ];
         return view('v-template', $data);
@@ -51,7 +51,7 @@ class Home extends BaseController
     public function GeoJSON()
     {
         $data = [
-            'judul' => 'GeoJSON Wilayah Sawit Jambi',
+            'judul' => 'GeoJSON Wilayah Kelapa Jambi',
             'page' => 'v_geojson'
         ];
         return view('v-template', $data);

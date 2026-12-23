@@ -6,17 +6,17 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta name="description" content="" />
         <meta name="author" content="" />
-        <title><?= esc($judul ?? 'WebGIS') ?> | WebGIS Sawit Jambi</title>
+        <title><?= esc($judul ?? 'WebGIS') ?> | WebGIS Kelapa Jambi</title>
         <link href="<?= base_url('sb-admin')?>/css/styles.css" rel="stylesheet" />
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Leaflet CSS & JS (Tahap Video 3) -->
+        
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
     </head>
     <body>
         <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
             <!-- Navbar Brand-->
-            <a class="navbar-brand ps-3" href="<?= base_url('Home') ?>">WebGIS Sawit Jambi</a>
+            <a class="navbar-brand ps-3" href="<?= base_url('Home') ?>">WebGIS Kelapa Jambi</a>
             <!-- Sidebar Toggle-->
             <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
             <!-- Navbar Search-->
