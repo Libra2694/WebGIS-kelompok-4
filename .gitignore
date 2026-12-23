@@ -1,0 +1,21 @@
+# CodeIgniter 4
+/vendor/
+.env
+*.log
+
+# Writable directories
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
